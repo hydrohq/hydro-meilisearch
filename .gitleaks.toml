@@ -1,0 +1,10 @@
+title = "hydro-meilisearch"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "unit test fixture secrets"
+paths = [
+  '''(^|/)meilisearch/[^/]*_test\.go$''',
+]
